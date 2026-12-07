@@ -59,9 +59,9 @@ void createList(listBooth &L);
 
 //parent
 adrBooth createParent(infoBooth info);
+adrBooth findParent(listBooth L, string idBooth);
 void insertParent(listBooth &L, adrBooth B);
 void deleteParent(listBooth &L, string idBooth);
-adrBooth findParent(listBooth L, string idBooth);
 adrBooth pilihBoothNama(listBooth L, string nama);
 void printParent(listBooth L);
 
