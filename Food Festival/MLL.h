@@ -74,7 +74,7 @@ void printMenu(adrBooth B);
 
 //child pesanan
 adrPesanan createPesanan(infoPesanan info, adrMenu M);
-void insertPesanan(ListBooth &L, adrBooth B, adrPesanan P);
+void insertPesanan(listBooth &L, adrBooth B, adrPesanan P);
 void deletePesanan(listBooth &L, string idBooth, string idPesanan);
 adrPesanan findPesanan(listBooth L, string idPesanan);
 adrPesanan pilihPesananNama(listBooth L, string nama);
