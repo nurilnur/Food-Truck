@@ -30,13 +30,6 @@ struct infoPesanan{
     string status;              //Menunggu, Dimasak, Selesai
 };
 
-struct elmBooth{
-    infoBooth info;
-    adrBooth next;
-    adrMenu firstMenu;          //list menu milik booth
-    adrPesanan firstPesanan;    //list pesanan milik booth
-};
-
 struct elmMenu{
     infoMenu info;
     adrMenu next;
@@ -48,31 +41,40 @@ struct elmPesanan{
     adrMenu menu;               //menu yang dipesan
 };
 
+struct elmBooth{
+    infoBooth info;
+    adrBooth next;
+    adrMenu firstMenu;          //list menu milik booth
+    adrPesanan firstPesanan;    //list pesanan milik booth
+};
+
 struct listBooth{
     adrBooth first;
 };
 
-//input bantu
-string bacaTeks(string label);
-int bacaAngka(string label);
 void createList(listBooth &L);
+void garis(int n);
+void headerBooth();
+void barisBooth(adrBooth B, int no);
+void headerPesanan();
+void barisPesanan(adrPesanan P, int no);
 
-//parent
+// parent
 adrBooth createParent(infoBooth info);
-adrBooth findParent(listBooth L, string idBooth);
 void insertParent(listBooth &L, adrBooth B);
 void deleteParent(listBooth &L, string idBooth);
+adrBooth findParent(listBooth L, string idBooth);
 adrBooth pilihBoothNama(listBooth L, string nama);
 void printParent(listBooth L);
 
-//child menu
+// child 1 (menu)
 adrMenu createMenu(infoMenu info);
 void insertMenu(listBooth &L, string idBooth, adrMenu M);
 void deleteMenu(listBooth &L, string idBooth, string idMenu);
 adrMenu findMenu(adrBooth B, string idMenu);
 void printMenu(adrBooth B);
 
-//child pesanan
+// child 2 (pesanan)
 adrPesanan createPesanan(infoPesanan info, adrMenu M);
 void insertPesanan(listBooth &L, adrBooth B, adrPesanan P);
 void deletePesanan(listBooth &L, string idBooth, string idPesanan);
@@ -80,9 +82,18 @@ adrPesanan findPesanan(listBooth L, string idPesanan);
 adrPesanan pilihPesananNama(listBooth L, string nama);
 void printPesanan(adrBooth B);
 
-//seluruh struktur dan fitur tambahan
+// seluruh struktur dan fitur tambahan
 void printAll(listBooth L);
 void ubahStatus(adrPesanan P, int pilihan);
 int hitungAntrean(adrBooth B);
 
-#endif                          // MLL_H_INCLUDED
+// menu program
+string buatIdPesanan(listBooth L);
+void inputTest(listBooth &L);
+int menuPelanggan();
+int menuPenjual();
+void kembaliMenu(int &opsi, listBooth &L);
+void pilihanPelanggan(int opsi, listBooth &L);
+void pilihanPenjual(int opsi, listBooth &L);
+
+#endif

@@ -1,11 +1,11 @@
 # depslib dependency file v1.0
-1796657517 source:d:\telkom university\semester 3\struktur data\kelas\food-truck\food festival\main.cpp
+1797062733 source:d:\telkom university\semester 3\struktur data\kelas\food-truck\food festival\main.cpp
 	<iostream>
 	"MLL.h"
 
-1796657693 d:\telkom university\semester 3\struktur data\kelas\food-truck\food festival\mll.h
+1797062730 d:\telkom university\semester 3\struktur data\kelas\food-truck\food festival\mll.h
 	<iostream>
 
-1796658118 source:d:\telkom university\semester 3\struktur data\kelas\food-truck\food festival\mll.cpp
+1797064228 source:d:\telkom university\semester 3\struktur data\kelas\food-truck\food festival\mll.cpp
 	"MLL.h"
 
